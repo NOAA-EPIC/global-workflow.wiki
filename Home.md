@@ -3,7 +3,9 @@
 Please reach out to david.burrows@noaa.gov (Alex Burrows) if you have questions or see issues. Thanks!
 
 **Clone**: 
-`git clone --recurse-submodules --branch=hourly_nest https://github.com/NOAA-EPIC/global-workflow.git`
+```
+git clone --recurse-submodules --branch=hourly_nest https://github.com/NOAA-EPIC/global-workflow.git
+```
 
 **Build**: 
 ```
