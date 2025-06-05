@@ -1,4 +1,4 @@
-[General instructions to run UFS-AR](https://docs.google.com/document/d/1xeFXiSUZ2P1ZuIvSswhVhF-fZiEaRdB3GabKYtmA8vo/edit?tab=t.0)
+[General instructions to run UFS-AR: hourly_nest branch of NOAA-EPIC's global-workflow](https://docs.google.com/document/d/1xeFXiSUZ2P1ZuIvSswhVhF-fZiEaRdB3GabKYtmA8vo/edit?tab=t.0)
 
 Please reach out to david.burrows@noaa.gov (Alex Burrows) if you have questions or see issues. Thanks!
 
