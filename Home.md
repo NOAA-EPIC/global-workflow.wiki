@@ -29,3 +29,16 @@ rocotorun -w hnest_C384_may29.xml -d hnest_C384_may29.db
 Fix files for globe and nest: /gpfs/f6/bil-fire8/world-shared/David.Burrows/global-nest/fix
 ICS: /gpfs/f6/bil-fire8/world-shared/David.Burrows/global-nest/ICS/global-nest/C384
 Dump data: /gpfs/f6/bil-fire8/world-shared/David.Burrows/global-nest/dump
+
+<div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-87ad1657-7fff-0501-01c0-4c154457a8ad">
+10-day of 120 hour forecasts | # Runtimes | CPUTimeRaw | Total CPU Time (seconds) | Total CPU time (days)
+-- | -- | -- | -- | --
+gfs_fcst_seg0 | 40 | 59433600 | 2377344000 | 27515.55556
+gdas_fcst_seg0 | 240 | 3705600 | 889344000 | 10293.33333
+gfs_anal | 40 | 3448704 | 137948160 | 1596.622222
+gdas_anal | 240 | 2886912 | 692858880 | 8019.2
+gdas_verfrad | 240 | 73728 | 17694720 | 204.8
+gdas_analdiag | 240 | 48960 | 11750400 | 136
+gfs_atmos_prod | 160 | 29568 | 4730880 | 54.75555556
+
+</div>
