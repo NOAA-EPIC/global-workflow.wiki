@@ -30,11 +30,11 @@ Fix files for globe and nest: /gpfs/f6/bil-fire8/world-shared/David.Burrows/glob
 ICS: /gpfs/f6/bil-fire8/world-shared/David.Burrows/global-nest/ICS/global-nest/C384
 Dump data: /gpfs/f6/bil-fire8/world-shared/David.Burrows/global-nest/dump
 
-Estimated CPU time (in days) for highest-grossing CPU jobs for 10 days of forecasts at 120 hours.
-gfs_fcst_seg0 27515.5
-gdas_fcst_seg0 10293.3
-gfs_anal 1596.6
-gdas_anal 8019.2
-gdas_verfrad 204.8
-gdas_analdiag 136
-gfs_atmos_prod 54.7
+Estimated CPU time for highest-grossing CPU jobs for 10 days of forecasts at 120 hours.
+* gfs_fcst_seg0 27515.5 days
+* gdas_fcst_seg0 10293.3 days
+* gfs_anal 1596.6 days
+* gdas_anal 8019.2 days
+* gdas_verfrad 204.8 days
+* gdas_analdiag 136 days
+* gfs_atmos_prod 54.7 days
